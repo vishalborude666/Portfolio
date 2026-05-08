@@ -14,9 +14,9 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "Portfolio of Diptadeep Sarkar - Software Developer",
+  title: "Portfolio of Vishal Borude - Software Developer",
   description:
-    "Portfolio of Diptadeep Sarkar - Software Developer & MERN Stack Developer. Currently pursuing B.Tech in Computer Engineering at VIIT Pune. Passionate about building innovative web applications and solving complex problems.",
+    "Portfolio of Vishal Borude - Software Developer & MERN Stack Developer. Currently pursuing B.Tech in Computer Engineering at VIIT Pune. Passionate about building innovative web applications and solving complex problems.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

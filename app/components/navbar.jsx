@@ -12,7 +12,7 @@ function Navbar() {
           <Link
             href="/"
             className="text-white text-2xl font-semibold tracking-wide no-underline flex items-center gap-2">
-            <span className="bg-gradient-to-r from-pink-500 to-violet-600 bg-clip-text text-transparent">Diptadeep</span>
+            <span className="bg-gradient-to-r from-pink-500 to-violet-600 bg-clip-text text-transparent">Vishal</span>
             <span className="text-xs px-2 py-1 rounded-full border border-[#353951] text-[#d3d8e8]">Portfolio</span>
           </Link>
         </div>

@@ -1,23 +1,17 @@
 export const skillsData = [
-  'Java',
-  'C++',
-  'JavaScript',
-  'HTML',
-  'CSS',
-  'SQL',
   'React',
-  'Node JS',
+  'Node.js',
   'Express',
   'MongoDB',
-  'MySQL',
-  'Git',
-  'Bootstrap',
-  'Tailwind',
-  'Canva',
   'Data Structures and Algorithm',
+  'JavaScript',
+  'MySQL',
   'DBMS',
   'OS',
-  'OOPS'
+  'OOPS',
+  'Git',
+  'Java',
+  'C++'
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.

@@ -1,4 +1,4 @@
-# Diptadeep Sarkar - Portfolio
+# Vishal Borude - Portfolio
 
 <p align="center">
   <strong>A modern, responsive portfolio showcasing my work as a Full Stack Developer</strong>
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I'm **Diptadeep Sarkar**, a professional and enthusiastic Software Developer with expertise in MERN stack development. Currently pursuing my Bachelor of Technology in Computer Engineering at Vishwakarma Institute of Information Technology, Pune, with an SGPA of 8.49.
+I'm **Vishal Borude**, a professional and enthusiastic Software Developer with expertise in MERN stack development. Currently pursuing my Bachelor of Technology in Computer Engineering at Vishwakarma Institute of Information Technology, Pune, with an SGPA of 7.69.
 
 ### 🚀 What I Do
 
@@ -76,10 +76,10 @@ my-portfolio/
 ### Getting Started
 
 1. **Clone the repository**
-   ```bash
-   git clone https://github.com/diptadeep21/my-portfolio.git
-   cd my-portfolio
-   ```
+  ```bash
+  git clone https://github.com/vishalborude/my-portfolio.git
+  cd my-portfolio
+  ```
 
 2. **Install dependencies**
    ```bash
@@ -175,11 +175,11 @@ Edit `utils/data/skills.js` to customize your skills list.
 
 ## 📧 Contact
 
-- **Email**: diptadeep21@gmail.com
-- **Phone**: +91 9970140241
-- **LinkedIn**: [linkedin.com/in/diptadeep](https://www.linkedin.com/in/diptadeep/)
-- **GitHub**: [github.com/diptadeep21](https://github.com/diptadeep21)
-- **LeetCode**: [leetcode.com/u/diptadeep21](https://leetcode.com/u/diptadeep21/)
+- **Email**: vishalborude666@gmail.com
+- **Phone**: +91 8552902726
+- **LinkedIn**: [linkedin.com/in/vishalborude](https://www.linkedin.com/in/vishalborude/)
+- **GitHub**: [github.com/vishalborude666](https://github.com/vishalborude666)
+- **LeetCode**: [leetcode.com/u/vishalborude666](https://leetcode.com/u/vishalborude666/)
 - **Location**: Pune, Maharashtra, India
 
 ---
@@ -200,7 +200,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  Made with ❤️ by Diptadeep Sarkar
+  Made with ❤️ by Vishal Borude
 </p>
 
 <p align="center">

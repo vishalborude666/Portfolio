@@ -12,7 +12,7 @@ function Footer() {
         </div>
         <div className="flex flex-col md:flex-row items-center justify-between">
           <p className="text-sm">
-            © Portfolio by <Link target="_blank" href="/" className="text-[#16f2b3]">Diptadeep Sarkar</Link>
+            © Portfolio by <Link target="_blank" href="/" className="text-[#16f2b3]">Vishal Borude</Link>
           </p>
           <div className="flex items-center gap-5" />
         </div>
